@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-28 18:09-0400\n"
-"PO-Revision-Date: 2026-06-22 06:20+0000\n"
+"PO-Revision-Date: 2026-06-29 08:07+0000\n"
 "Last-Translator: NF <rkavt@smartprojects.ge>\n"
 "Language-Team: Georgian <http://weblate.sugarlabs.org/projects/"
 "sugar-activities/solar-system/ka/>\n"
@@ -25,67 +25,67 @@ msgstr "მზის სისტემა"
 
 #: constants.py:144
 msgid "Sun"
-msgstr ""
+msgstr "მზე"
 
 #: constants.py:146
 msgid "Mercury"
-msgstr ""
+msgstr "მერკური"
 
 #: constants.py:147
 msgid "Venus"
-msgstr ""
+msgstr "ვენერა"
 
 #: constants.py:148
 msgid "Earth"
-msgstr ""
+msgstr "დედამიწა"
 
 #: constants.py:149
 msgid "Mars"
-msgstr ""
+msgstr "მარსი"
 
 #: constants.py:150
 msgid "Jupiter"
-msgstr ""
+msgstr "იუპიტერი"
 
 #: constants.py:151
 msgid "Saturn"
-msgstr ""
+msgstr "სატურნი"
 
 #: constants.py:152
 msgid "Uranus"
-msgstr ""
+msgstr "ურანი"
 
 #: constants.py:153
 msgid "Neptune"
-msgstr ""
+msgstr "ნეპტუნი"
 
 #: constants.py:155
 msgid "Moon"
-msgstr ""
+msgstr "მთვარე"
 
 #: constants.py:156
 msgid "Fobos"
-msgstr ""
+msgstr "ფობოსი"
 
 #: constants.py:157
 msgid "Deimos"
-msgstr ""
+msgstr "დეიმოსი"
 
 #: constants.py:158
 msgid "Io"
-msgstr ""
+msgstr "იო"
 
 #: constants.py:159
 msgid "Europa"
-msgstr ""
+msgstr "ევროპა"
 
 #: constants.py:160
 msgid "Ganymede"
-msgstr ""
+msgstr "განიმედი"
 
 #: constants.py:161
 msgid "Callisto"
-msgstr ""
+msgstr "კალისტო"
 
 #: toolbars.py:63
 msgid "Show solar system"
@@ -109,7 +109,7 @@ msgstr ""
 
 #: toolbars.py:182 toolbars.py:214
 msgid "Stop"
-msgstr ""
+msgstr "გაჩერება"
 
 #: toolbars.py:188
 msgid "Run slow"
@@ -125,7 +125,7 @@ msgstr ""
 
 #: toolbars.py:224
 msgid "Start"
-msgstr ""
+msgstr "დაწყება"
 
 #: toolbars.py:258
 msgid "What should you know before using Solar System?"
@@ -197,4 +197,4 @@ msgstr ""
 
 #: utils.py:128
 msgid "Unknown"
-msgstr ""
+msgstr "უცნობი"
